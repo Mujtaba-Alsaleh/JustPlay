@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=JustPlay
+Comment=Launch Windows games with Proton via umu
+Exec=justplay launch %f
+Icon=applications-games
+Terminal=false
+StartupNotify=true
+Categories=Game;
+MimeType=application/x-ms-dos-executable;application/x-msdownload;
